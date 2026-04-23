@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="96">
+    <author>Bruno Alves - bruno6821@gmail.com</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Flashlight Tree Deleter</en>
+        <pt>Deletador de Arvores por Lanterna</pt>
+        <de>Taschenlampen-Baumentferner</de>
+        <es>Eliminador de Arboles con Linterna</es>
+        <fr>Suppresseur d'Arbres a la Lampe Torche</fr>
+    </title>
+    <description>
+<en><![CDATA[Point your handheld flashlight at a tree and flick it off+on (within 3 seconds) to instantly delete the tree, stump, or fallen log you're aiming at.
+
+HOW TO USE:
+1. On foot, walk up to a tree until the info panel (Type / Length / Volume) appears in the bottom-right corner (~5 meters range).
+2. With the flashlight ON, press F to turn it off, then F again to turn it back on — all within 3 seconds.
+3. The targeted tree disappears instantly.
+
+Works on:
+- Standing trees
+- Stumps / remnants from cuts
+- Fallen logs
+- Any splitShape the player can target
+
+No configuration required. Single-player only.
+
+MIT license — free to use, modify, and redistribute.]]></en>
+<pt><![CDATA[Aponte sua lanterna de mao em uma arvore e faca o flick (apagar+acender em menos de 3 segundos) para deletar instantaneamente a arvore, toco ou tronco que voce esta mirando.
+
+COMO USAR:
+1. A pe, aproxime-se de uma arvore ate o painel de info (Tipo / Comprimento / Volume) aparecer no canto inferior direito (~5 metros de alcance).
+2. Com a lanterna LIGADA, pressione F para apagar e F de novo para acender — tudo em menos de 3 segundos.
+3. A arvore apontada some instantaneamente.
+
+Funciona em:
+- Arvores em pe
+- Tocos/cepos
+- Troncos caidos
+- Qualquer splitShape que o player conseguir apontar
+
+Sem configuracao. Apenas single-player.
+
+Licenca MIT — livre para usar, modificar e redistribuir.]]></pt>
+<de><![CDATA[Richte deine Handtaschenlampe auf einen Baum und mache einen Flick (aus+an innerhalb von 3 Sekunden), um den anvisierten Baum, Stumpf oder gefallenen Stamm sofort zu loeschen.
+
+ANWENDUNG:
+1. Gehe zu Fuss an einen Baum heran, bis das Info-Panel (Typ / Laenge / Volumen) unten rechts erscheint (~5 Meter Reichweite).
+2. Druecke bei eingeschalteter Taschenlampe F (aus), dann F (an) — alles innerhalb von 3 Sekunden.
+3. Der anvisierte Baum verschwindet sofort.
+
+Funktioniert bei:
+- Stehenden Baeumen
+- Baumstuempfen
+- Gefallenen Staemmen
+- Jeder vom Spieler anvisierbaren SplitShape
+
+Keine Konfiguration. Nur Singleplayer.
+
+MIT-Lizenz.]]></de>
+<es><![CDATA[Apunta tu linterna de mano a un arbol y haz un flick (apagar+encender en menos de 3 segundos) para eliminar instantaneamente el arbol, tocon o tronco que estas apuntando.
+
+COMO USAR:
+1. A pie, acercate a un arbol hasta que aparezca el panel de info (Tipo / Longitud / Volumen) en la esquina inferior derecha (~5 metros).
+2. Con la linterna encendida, presiona F (apagar) y F de nuevo (encender) — todo en menos de 3 segundos.
+3. El arbol apuntado desaparece al instante.
+
+Funciona con:
+- Arboles en pie
+- Tocones
+- Troncos caidos
+- Cualquier splitShape que el jugador pueda apuntar
+
+Sin configuracion. Solo un jugador.
+
+Licencia MIT.]]></es>
+<fr><![CDATA[Pointe ta lampe torche portable sur un arbre et fais un flick (eteindre+allumer en moins de 3 secondes) pour supprimer instantanement l'arbre, la souche ou le tronc tombe que tu vises.
+
+UTILISATION:
+1. A pied, approche-toi d'un arbre jusqu'a ce que le panneau d'info (Type / Longueur / Volume) apparaisse en bas a droite (~5 metres).
+2. Avec la lampe allumee, appuie sur F (eteindre) puis F (allumer) — le tout en moins de 3 secondes.
+3. L'arbre vise disparait instantanement.
+
+Fonctionne sur :
+- Arbres debout
+- Souches
+- Troncs tombes
+- Toute splitShape ciblable par le joueur
+
+Aucune configuration. Solo uniquement.
+
+Licence MIT.]]></fr>
+    </description>
+    <iconFilename>icon.dds</iconFilename>
+    <multiplayer supported="false"/>
+
+    <extraSourceFiles>
+        <sourceFile filename="scripts/FlashlightTreeDeleter.lua"/>
+    </extraSourceFiles>
+</modDesc>
